@@ -12,7 +12,7 @@ class WXMenuFormField extends Field
         'vendor/laravel-admin-ext/wxmenu/css/style.min.css'
     ];
     protected static $js = [
-        'https://cdn.jsdelivr.net/npm/vue',
+        'https://cdn.jsdelivr.net/npm/vue@2',
         'vendor/laravel-admin-ext/wxmenu/js/index.min.js'
     ];
 
